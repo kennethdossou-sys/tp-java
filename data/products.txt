@@ -1,0 +1,21 @@
+19|Laptop|1350.0|2|TechShop
+1|Laptop|1500.0|10|
+2|Smartphone|800.0|5|
+3|Tablette|600.0|8|
+4|Ecouteurs|50.0|20|
+5|Clavier|75.0|15|
+6|Souris|30.0|25|
+7|Moniteur|400.0|4|
+8|Disque Dur|120.0|7|
+9|Webcam|90.0|6|
+10|Laptop|1200.0|3|
+11|Smartphone|750.0|8|
+12|Tablette|550.0|5|
+13|Chargeur|25.0|30|
+14|Coque|15.0|50|
+15|Ecouteurs|45.0|12|
+16|Powerbank|60.0|10|
+17|Cable USB|10.0|40|
+18|Montre|200.0|6|
+20|Moniteur|380.0|3|
+21|Bonbon|1200.0|20|
